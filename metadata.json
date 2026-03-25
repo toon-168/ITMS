@@ -1,0 +1,5 @@
+{
+  "name": "ITMS - IT Management System",
+  "description": "A modern web application for managing computer assets with real-time Google Sheets integration, per-column filtering, and inline editing features, designed with a professional purple aesthetic.",
+  "requestFramePermissions": []
+}
